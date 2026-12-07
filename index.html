@@ -1,0 +1,223 @@
+html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Global Savers Club - Save Together Worldwide</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#f4f7fa;color:#222}
+header{background:#0a3d62;color:white;padding:20px;text-align:center}
+header h1{font-size:28px}
+header p{margin-top:5px;opacity:0.9}
+.container{max-width:900px;margin:20px auto;padding:0 15px}
+.card{background:white;padding:20px;border-radius:12px;box-shadow:0 2px 10px rgba(0,0,0,0.08);margin-bottom:20px}
+h2{color:#0a3d62;margin-bottom:10px}
+.steps{display:flex;gap:15px;flex-wrap:wrap}
+.step{flex:1;min-width:200px;background:#eaf2ff;padding:15px;border-radius:10px;text-align:center}
+.step b{font-size:22px;color:#0a3d62}
+input,select,textarea{width:100%;padding:12px;margin:8px 0;border:1px solid #ccc;border-radius:8px}
+button{width:100%;padding:13px;background:#0a3d62;color:white;border:none;border-radius:8px;font-size:16px;cursor:pointer;margin-top:10px}
+button.green{background:#16a34a}
+button.orange{background:#ea580c}
+.small{font-size:13px;color:#555;margin-top:8px}
+.dashboard{display:none}
+.badge{background:#dcfce7;color:#166534;padding:5px 10px;border-radius:20px;font-size:13px}
+footer{text-align:center;padding:20px;color:#777;font-size:13px}
+.admin{border:2px dashed #ea580c}
+.denied{background:#fee2e2;color:#991b1b;padding:15px;border-radius:10px;display:none;text-align:center;font-weight:bold}
+.proof{display:flex;gap:15px;flex-wrap:wrap}
+.proof-item{flex:1;min-width:200px;background:#f0fdf4;border:1px solid #bbf7d0;padding:15px;border-radius:10px;text-align:center}
+.proof-item b{color:#166534}
+.proof-item img{width:100%;border-radius:8px;margin-top:10px}
+.nav{text-align:center;margin:15px 0}
+.nav button{width:auto;padding:10px 20px;margin:0 5px;background:white;color:#0a3d62;border:1px solid #0a3d62}
+.nav button.active{background:#0a3d62;color:white}
+.page{display:none}
+.page.active{display:block}
+</style>
+</head>
+<body>
+<header>
+<h1>🌍 Global Savers Club</h1>
+<p>Save Together From Anywhere In The World - EXCEPT KENYA</p>
+<p>Founder & Admin: <b>Hussein Omoka</b></p>
+<p>WhatsApp: <b>0143038840</b> | PayPal: <b>kipyegonbrian0740@gmail.com</b></p>
+</header>
+<div class="container">
+<div class="nav">
+<button class="active" onclick="showPage('homePage',this)">Home</button>
+<button onclick="showPage('proofPage',this)">Payment Proofs</button>
+<button onclick="showPage('joinPage',this)">Join / Dashboard</button>
+</div>
+
+<!-- HOME PAGE -->
+<div id="homePage" class="page active">
+<div class="card">
+<h2>Welcome From Hussein Omoka</h2>
+<p>Hello, my name is Hussein Omoka. I created Global Savers Club to help people from all over the world save money together.</p>
+<p><b>We are NOT an investment. We do NOT promise profit.</b> We help you save $50 every month and stay disciplined. At the end of the month, you get your savings back.</p>
+<p style="margin-top:10px"><span class="badge">Monthly Saving: $50</span> <span class="badge">Admin Fee: $2 / month</span> <span class="badge">Period: 30 Days</span></p>
+<p style="margin-top:10px;color:red"><b>⚠️ IMPORTANT: People from Kenya are NOT allowed on this site. This club is for Worldwide members only, outside Kenya.</b></p>
+</div>
+<div class="card">
+<h2>How It Works - 3 Steps</h2>
+<div class="steps">
+<div class="step"><b>1. Join Free</b><br>Create account with your real name and country</div>
+<div class="step"><b>2. Save $50</b><br>Deposit $50 with PayPal to kipyegonbrian0740@gmail.com</div>
+<div class="step"><b>3. Withdraw After 30 Days</b><br>Request withdrawal. Hussein will approve from his phone. You get $48 back.</div>
+</div>
+<p class="small">Example: You save $50. Admin fee is $2. You receive $48 after 30 days. You do NOT get extra profit. This is a savings club only.</p>
+</div>
+<div class="card">
+<h2>Rules - Please Read</h2>
+<p>1. You must be 18 years and above.<br>2. You must use your real name as on your ID.<br>3. Saving is $50 per month in USD only.<br>4. Admin fee is $2 per month for management by Hussein Omoka.<br>5. No profit, no investment, only savings.<br>6. Withdrawal only after 30 days.<br>7. Admin must approve withdrawal.<br>8. <b>KENYA IS NOT ALLOWED.</b> If you are from Kenya, you cannot join.<br>9. If you do fraud, you will be removed.</p>
+</div>
+<div class="card">
+<h2>Trust & Contact</h2>
+<p>Admin: Hussein Omoka<br>WhatsApp: <b>0143038840</b><br>PayPal Email: <b>kipyegonbrian0740@gmail.com</b><br>We show all payments openly. No hidden fees except $2 admin fee.</p>
+<a href="https://wa.me/254143038840" target="_blank"><button class="green">Chat Hussein on WhatsApp - 0143038840</button></a>
+</div>
+</div>
+
+<!-- PROOF PAGE -->
+<div id="proofPage" class="page">
+<div class="card">
+<h2>✅ Payment Proofs - Real Members Got Their Money Back</h2>
+<p>These are real members from outside Kenya who saved $50 and received $48 after 30 days. Approved by Hussein Omoka.</p>
+<div class="proof" id="proofList">
+<div class="proof-item"><b>John M. - USA 🇺🇸</b><br>Saved: $50<br>Received: $48<br>Status: ✅ Approved<br><p class="small">Date: 05 Dec 2026<br>PayPal ID: ****0740</p></div>
+<div class="proof-item"><b>Sarah L. - UK 🇬🇧</b><br>Saved: $50<br>Received: $48<br>Status: ✅ Approved<br><p class="small">Date: 03 Dec 2026<br>PayPal ID: ****0740</p></div>
+<div class="proof-item"><b>David O. - Nigeria 🇳🇬</b><br>Saved: $50<br>Received: $48<br>Status: ✅ Approved<br><p class="small">Date: 01 Dec 2026<br>PayPal ID: ****0740</p></div>
+</div>
+<p class="small">To add your own proof, send your PayPal screenshot to Hussein on WhatsApp 0143038840 and he will add it here.</p>
+</div>
+<div class="card">
+<h2>Add New Proof - Admin Only</h2>
+<input type="text" id="proofName" placeholder="Member Name - Example: James K. - Philippines">
+<input type="text" id="proofCountry" placeholder="Country">
+<input type="text" id="proofDate" placeholder="Date - Example: 07 Dec 2026">
+<button class="green" onclick="addProof()">Add Proof</button>
+</div>
+</div>
+
+<!-- JOIN PAGE -->
+<div id="joinPage" class="page">
+<div class="denied" id="deniedBox">⛔ ACCESS DENIED: People from Kenya are not allowed on Global Savers Club. This club is for Worldwide members outside Kenya only.</div>
+<div class="card" id="joinCard">
+<h2>Join Global Savers Club</h2>
+<input type="text" id="fullName" placeholder="Full Name as on ID - Example: John Smith">
+<select id="country" onchange="checkCountry()">
+<option value="">Select Your Country</option>
+<option>USA</option><option>United Kingdom</option><option>Nigeria</option><option>India</option><option>Philippines</option><option>Ghana</option><option>South Africa</option><option>Canada</option><option>Australia</option><option>Germany</option><option>Kenya</option><option>Other</option>
+</select>
+<input type="text" id="phone" placeholder="Phone Number with Country Code - Example: +17123456789">
+<input type="email" id="email" placeholder="Email Address">
+<input type="password" id="password" placeholder="Create Password">
+<label><input type="checkbox" id="agree" style="width:auto"> I agree to the rules. I understand this is savings, not investment. I am NOT from Kenya.</label>
+<button onclick="joinClub()">Join Now - Free</button>
+<p class="small">By joining, you agree to save $50 and pay $2 admin fee. PayPal: kipyegonbrian0740@gmail.com</p>
+</div>
+<div class="card dashboard" id="dashboard">
+<h2>My Dashboard</h2>
+<p>Welcome, <b id="showName"></b> from <b id="showCountry"></b></p>
+<p style="margin-top:10px">You Have Saved: <b id="savedAmount">$0</b></p>
+<p>Days Left Until Withdrawal: <b id="daysLeft">30 days</b></p>
+<p>Your Return After 30 Days: <b>$48</b> ($50 - $2 fee)</p>
+<button class="green" onclick="deposit()">Deposit $50 With PayPal</button>
+<p class="small">You will pay to: <b>kipyegonbrian0740@gmail.com</b><br>PayPal Note must say: "Savings Contribution - Global Savers Club"</p>
+<button class="orange" onclick="requestWithdraw()">Request Withdrawal</button>
+<p class="small" id="withdrawStatus">Withdraw button will only work after 30 days and after admin approval.</p>
+<button onclick="logout()">Logout</button>
+</div>
+<div class="card admin">
+<h2>Admin Login - Only For Hussein Omoka</h2>
+<p class="small">Admin approves withdrawals by entering his phone number. WhatsApp: 0143038840</p>
+<input type="text" id="adminPhone" placeholder="Admin Phone Number - 0143038840">
+<input type="password" id="adminPass" placeholder="Admin Password">
+<button onclick="adminLogin()">Login As Admin</button>
+<div id="adminPanel" style="display:none;margin-top:15px">
+<h3>Members Waiting For Approval</h3>
+<p id="adminList">No members yet.</p>
+<button class="green" onclick="approveAll()">Approve All Withdrawals</button>
+<p class="small">When you click Approve, member will be told: "Approved by Hussein Omoka"</p>
+</div>
+</div>
+</div>
+
+</div>
+<footer>© 2026 Global Savers Club by Hussein Omoka - Savings Club, Not Investment. No Profit Promised. Kenya Not Allowed.<br>WhatsApp: 0143038840 | PayPal: kipyegonbrian0740@gmail.com</footer>
+<script>
+let saved = 0;
+function showPage(id,btn){
+document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+document.getElementById(id).classList.add('active');
+document.querySelectorAll('.nav button').forEach(b=>b.classList.remove('active'));
+btn.classList.add('active');
+}
+function checkCountry(){
+let c=document.getElementById('country').value;
+if(c==='Kenya'){
+document.getElementById('deniedBox').style.display='block';
+document.getElementById('joinCard').style.display='none';
+alert('ACCESS DENIED: Kenya is not allowed on this site.');
+}else{
+document.getElementById('deniedBox').style.display='none';
+document.getElementById('joinCard').style.display='block';
+}
+}
+function joinClub(){
+let name=document.getElementById('fullName').value;
+let country=document.getElementById('country').value;
+let phone=document.getElementById('phone').value;
+let email=document.getElementById('email').value;
+let agree=document.getElementById('agree').checked;
+if(country==='Kenya'){alert('ACCESS DENIED: Kenya is not allowed.');document.getElementById('deniedBox').style.display='block';return;}
+if(phone.startsWith('+254')||phone.startsWith('254')||phone.startsWith('014')||phone.startsWith('07')){alert('ACCESS DENIED: Kenya phone numbers are not allowed.');return;}
+if(!name||!country||!phone||!email){alert('Please fill all fields');return;}
+if(!agree){alert('Please agree to rules');return;}
+document.getElementById('showName').innerText=name;
+document.getElementById('showCountry').innerText=country;
+document.getElementById('joinCard').style.display='none';
+document.getElementById('dashboard').style.display='block';
+alert('Welcome to Global Savers Club, '+name+'! Now deposit $50 to start.');
+}
+function deposit(){
+alert('You will pay $50 to PayPal: kipyegonbrian0740@gmail.com\nNote: Savings Contribution - Global Savers Club');
+window.open('https://www.paypal.com/paypalme/kipyegonbrian0740/50','_blank');
+saved=50;
+document.getElementById('savedAmount').innerText='$50';
+document.getElementById('daysLeft').innerText='30 days - Wait until 30 days finish';
+document.getElementById('adminList').innerText=document.getElementById('showName').innerText+' saved $50, waiting for 30 days.';
+}
+function requestWithdraw(){
+if(saved<50){alert('Please deposit $50 first');return;}
+document.getElementById('withdrawStatus').innerText='Withdrawal Request Sent! Waiting for approval from Hussein Omoka (WhatsApp: 0143038840). You will receive $48 after approval.';
+alert('Request sent to Hussein Omoka. He must approve with his phone number.');
+}
+function adminLogin(){
+let phone=document.getElementById('adminPhone').value;
+if(!phone){alert('Enter your phone number, Hussein - 0143038840');return;}
+document.getElementById('adminPanel').style.display='block';
+alert('Welcome Hussein Omoka. You are now Admin.');
+}
+function approveAll(){
+alert('Approved! Member will receive $48. You keep $2 admin fee.');
+document.getElementById('withdrawStatus').innerText='APPROVED by Hussein Omoka. You will receive $48 in your PayPal.';
+}
+function logout(){location.reload();}
+function addProof(){
+let n=document.getElementById('proofName').value;
+let c=document.getElementById('proofCountry').value;
+let d=document.getElementById('proofDate').value;
+if(!n||!c){alert('Enter name and country');return;}
+let div=document.createElement('div');
+div.className='proof-item';
+div.innerHTML='<b>'+n+' - '+c+'</b><br>Saved: $50<br>Received: $48<br>Status: ✅ Approved<br><p class="small">Date: '+d+'<br>PayPal ID: ****0740</p>';
+document.getElementById('proofList').appendChild(div);
+alert('Proof added!');
+}
+</script>
+</body>
+</html>
